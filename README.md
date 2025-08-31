@@ -3,6 +3,10 @@
 This project simulates satellite orbit pointing and attitude control using MATLAB.  
 It also supports 3D visualization of the satellite using an STL model.
 
+
+
+<img width="1001" height="728" alt="output" src="https://github.com/user-attachments/assets/655b6307-110d-420f-abc9-f896b76501b3" />
+
 ---
 
 ## How to Run
